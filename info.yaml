@@ -20,34 +20,34 @@ source_files:
 
 pinout:
 
-  # Input pinout
-  ui[0]: "DATA_IN"
-  ui[1]: "DATA_VALID"
-  ui[2]: "START"
-  ui[3]: "POLY_SEL"
-  ui[4]: "CHECK_MODE"
-  ui[5]: "FINISH"
-  ui[6]: "READ_NEXT"
-  ui[7]: ""
+# Input pinout
+ui[0]: "DATA_IN"
+ui[1]: "DATA_VALID"
+ui[2]: "START"
+ui[3]: "POLY_SEL"
+ui[4]: "CHECK_MODE"
+ui[5]: "FINISH"
+ui[6]: "READ_NEXT"
+ui[7]: ""
 
-  # Output pinout
-  uo[0]: "CRC_SERIAL_OUT"
-  uo[1]: "BUSY"
-  uo[2]: "DONE"
-  uo[3]: "ERROR"
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
-  uo[7]: ""
+# Output pinout
+uo[0]: "CRC_SERIAL_OUT"
+uo[1]: "BUSY"
+uo[2]: "DONE"
+uo[3]: "ERROR"
+uo[4]: ""
+uo[5]: ""
+uo[6]: ""
+uo[7]: ""
 
-  # Bidirectional pins unused
-  uio[0]: ""
-  uio[1]: ""
-  uio[2]: ""
-  uio[3]: ""
-  uio[4]: ""
-  uio[5]: ""
-  uio[6]: ""
-  uio[7]: ""
+# Bidirectional pins unused
+uio[0]: ""
+uio[1]: ""
+uio[2]: ""
+uio[3]: ""
+uio[4]: ""
+uio[5]: ""
+uio[6]: ""
+uio[7]: ""
 
 yaml_version: 6
