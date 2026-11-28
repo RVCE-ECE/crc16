@@ -1,53 +1,51 @@
 # TinyTapeout project information
 
 project:
+  title: "Configurable CRC-16 Hardware Engine"
+  author: "Tarun"
+  discord: ""
+  description: "Serial CRC-16 generator and checker supporting selectable polynomials."
+  language: "Verilog"
+  clock_hz: 50000000
 
-title: "Configurable CRC-16 Hardware Engine"
-author: "Tarun"
-discord: ""
-description: "Serial CRC-16 generator and checker supporting selectable polynomials."
-language: "Verilog"
-clock_hz: 50000000
+  tiles: "1x1"
 
-tiles: "1x1"
+  top_module: "tt_um_tarun135678_crc16"
 
-top_module: "tt_um_tarun135678_crc16"
-
-source_files:
-  - "project.v"
-  - "crc16_core.v"
-  - "crc16_controller.v"
-
-pinout:
+  source_files:
+    - "project.v"
+    - "crc16_core.v"
+    - "crc16_controller.v"
 
 # Input pinout
-ui[0]: "DATA_IN"
-ui[1]: "DATA_VALID"
-ui[2]: "START"
-ui[3]: "POLY_SEL"
-ui[4]: "CHECK_MODE"
-ui[5]: "FINISH"
-ui[6]: "READ_NEXT"
-ui[7]: ""
+pinout:
+  ui[0]: "DATA_IN"
+  ui[1]: "DATA_VALID"
+  ui[2]: "START"
+  ui[3]: "POLY_SEL"
+  ui[4]: "CHECK_MODE"
+  ui[5]: "FINISH"
+  ui[6]: "READ_NEXT"
+  ui[7]: ""
 
-# Output pinout
-uo[0]: "CRC_SERIAL_OUT"
-uo[1]: "BUSY"
-uo[2]: "DONE"
-uo[3]: "ERROR"
-uo[4]: ""
-uo[5]: ""
-uo[6]: ""
-uo[7]: ""
+  # Output pinout
+  uo[0]: "CRC_SERIAL_OUT"
+  uo[1]: "BUSY"
+  uo[2]: "DONE"
+  uo[3]: "ERROR"
+  uo[4]: ""
+  uo[5]: ""
+  uo[6]: ""
+  uo[7]: ""
 
-# Bidirectional pins unused
-uio[0]: ""
-uio[1]: ""
-uio[2]: ""
-uio[3]: ""
-uio[4]: ""
-uio[5]: ""
-uio[6]: ""
-uio[7]: ""
+  # Bidirectional pins unused
+  uio[0]: ""
+  uio[1]: ""
+  uio[2]: ""
+  uio[3]: ""
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
 
 yaml_version: 6
