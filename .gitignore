@@ -11,3 +11,15 @@ test/sim_build
 test/__pycache__/
 test/results.xml
 test/gate_level_netlist.v
+
+# Python virtual environment
+.venv/
+
+# Local simulation executables
+controller_sim
+crc16_sim
+crc16_top_sim
+
+# Local backups
+info_original.yaml
+src/rtl_backup/
