@@ -1,24 +1,26 @@
 # TinyTapeout project information
 
 project:
-  title: "Configurable CRC-16 Hardware Engine"
-  author: "Tarun"
-  discord: ""
-  description: "Serial CRC-16 generator and checker supporting selectable polynomials."
-  language: "Verilog"
-  clock_hz: 50000000
 
-  tiles: "1x1"
+title: "Configurable CRC-16 Hardware Engine"
+author: "Tarun"
+discord: ""
+description: "Serial CRC-16 generator and checker supporting selectable polynomials."
+language: "Verilog"
+clock_hz: 50000000
 
-  top_module: "tt_um_tarun135678_crc16"
+tiles: "1x1"
 
-  source_files:
-    - "project.v"
-    - "crc16_core.v"
-    - "crc16_controller.v"
+top_module: "tt_um_tarun135678_crc16"
 
-# Input pinout
+source_files:
+  - "project.v"
+  - "crc16_core.v"
+  - "crc16_controller.v"
+
 pinout:
+
+  # Input pinout
   ui[0]: "DATA_IN"
   ui[1]: "DATA_VALID"
   ui[2]: "START"
