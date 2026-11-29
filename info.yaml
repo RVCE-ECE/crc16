@@ -2,7 +2,7 @@
 
 project:
   title: "Configurable CRC-16 Hardware Engine"
-  author: "Tarun"
+  author: "Tanmay Sharad Joshi, Tarun S K, Tejasvi Mallaiah, Sudeep P Hande, Shylashree N, RVCollege of Engineering"
   discord: ""
   description: "Serial CRC-16 generator and checker supporting selectable polynomials."
   language: "Verilog"
