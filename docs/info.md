@@ -84,3 +84,9 @@ The bidirectional pins `uio[7:0]` are unused and their output-enable signals rem
 ## External hardware
 
 No external hardware is required. The project is a standalone digital hardware block intended for implementation on the TinyTapeout SkyWater SKY130 platform.
+
+## Credits
+
+We gratefully acknowledge the Center of Excellence (CoE) in Integrated Circuits and Systems (ICAS) and the Department of Electronics and Communication Engineering (ECE) for providing the necessary resources and guidance.
+
+Special thanks to Dr. H V Ravish Aradhya (HoD - ECE), Dr. K R Usha Rani (Associate Dean - PG), Dr. K. S. Geetha (Vice Principal), and Dr. K. N. Subramanya (Principal) for their constant encouragement and support in facilitating this Tiny Tapeout SKY26C submission.
